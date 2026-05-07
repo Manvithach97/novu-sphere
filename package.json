@@ -1,0 +1,13 @@
+{
+  "dependencies": {  //libraries your project needs to run
+    "axios": "^1.9.0",  //Lets the frontend or backend make HTTP requests to APIs
+    "jwt-decode": "^4.0.0",  //Decodes JWT tokens on the client-side to read payload data (like user ID or role).
+    "multer": "^2.0.1",  //Middleware for handling file uploads in Node.js/Express.
+    "react-modal": "^3.16.3", //Create popup dialogs for forms, confirmation boxes,
+    "react-router-dom": "^7.5.2"
+  }
+}
+
+// If you run npm install, 
+// all these packages are automatically installed in node_modules.
+// list of ingredients + tools + oven settings!!

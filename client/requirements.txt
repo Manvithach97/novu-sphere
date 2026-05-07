@@ -1,0 +1,10 @@
+react
+react-dom
+react-router-dom
+framer-motion
+tailwindcss@3
+autoprefixer
+postcss
+react-modal
+axios
+jwt-decode
